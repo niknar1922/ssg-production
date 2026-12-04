@@ -1123,6 +1123,54 @@
       .tool-card-btn:hover {
         opacity: 0.88;
       }
+      .tool-card--studio {
+        background:
+          linear-gradient(145deg, #173c51, #242348 70%) padding-box,
+          linear-gradient(135deg, #42e0d0, #9571ff 65%, #c6a7ff) border-box;
+        border: 1px solid transparent;
+      }
+      .studio-icon {
+        width: 48px;
+        height: 48px;
+        display: grid;
+        place-items: center;
+        margin-bottom: 16px;
+        border-radius: 12px;
+        color: #a6fff3;
+        background: rgba(83, 230, 213, 0.12);
+      }
+      .studio-tagline {
+        font-size: clamp(24px, 2.6vw, 30px);
+        font-weight: 800;
+        line-height: 1.25;
+        letter-spacing: -0.035em;
+        color: #acfff2;
+        margin-bottom: 16px;
+      }
+      .studio-tagline span { color: #d0bcff; }
+      .studio-coming-soon {
+        align-self: flex-start;
+        padding: 7px 11px;
+        margin-bottom: 20px;
+        border: 1px solid rgba(196, 174, 255, 0.35);
+        border-radius: 8px;
+        color: #e4d8ff;
+        background: rgba(154, 109, 255, 0.12);
+        font-size: 12px;
+        line-height: 1.5;
+        font-weight: 600;
+      }
+      .tool-card--studio .tool-card-btn {
+        background: linear-gradient(110deg, #57e5d6, #b5a3ff);
+        color: #111d38;
+      }
+      .tool-card--studio .tool-card-btn:focus-visible {
+        outline: 3px solid #acfff2;
+        outline-offset: 4px;
+      }
+      .tool-card--studio .tool-card-disclaimer {
+        color: rgba(255, 255, 255, 0.65);
+      }
       .solution-cta-row {
         margin-top: 4px;
       }
@@ -1506,21 +1554,27 @@
           <p class="tool-card-disclaimer">No account needed. No commitment.</p>
         </div>
 
-        <div class="tool-card">
-          <div class="tool-card-icon">📐</div>
-          <div class="tool-card-title">Apparel Placement Guide</div>
-          <div class="tool-card-stat">One</div>
-          <div class="tool-card-stat-label">less thing to figure out</div>
+        <div class="tool-card tool-card--studio">
+          <div class="studio-icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+              <path d="m11 6-7 5 4 6 3-2v12h14V15l3 2 3-6-8-5c-1 4-10 4-12 0Z" transform="translate(-2 0)" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M13 17h6m-6 4h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="tool-card-title">Apparel Studio</div>
+          <p class="studio-tagline">Design it. See it.<br /><span>Share it. Sell it.</span></p>
+          <p class="studio-coming-soon">Canva integration coming in 2027</p>
           <p class="tool-card-body">
-            Not sure where the logo goes? Left chest, full back, sleeve? The
-            placement guide takes the guesswork out of design decisions — so you
-            can hand off a clear brief and get exactly what you pictured.
+            Bring your apparel ideas into focus. Explore logo placement, see
+            how your design comes together, and share a clear brief with your
+            team — from the first idea to the final look.
           </p>
           <a
             href="https://schoolsolutionsglobal.com/placementguide/"
             target="_blank"
+            rel="noopener noreferrer"
             class="tool-card-btn"
-            >View the Placement Guide →</a
+            >Explore Apparel Studio →</a
           >
           <p class="tool-card-disclaimer">
             Free resource. No sign-in required.
